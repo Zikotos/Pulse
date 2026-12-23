@@ -92,16 +92,50 @@ header span{background:var(--ink);color:#fff;font:700 13px var(--mono);letter-sp
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 [hidden]{display:none!important}
 </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="premium-design-system">
+:root{color-scheme:light dark;--page:#fff;--surface:#fff;--soft:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--border:rgba(29,29,31,.09);--glass:rgba(255,255,255,.72);--shadow:0 24px 60px -28px rgba(0,0,0,.19);--small-shadow:0 8px 24px -14px rgba(0,0,0,.18);--accent:#8daee0;--ease:cubic-bezier(.22,1,.36,1);--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--lime:var(--soft);--b:1px solid var(--border);--sh:var(--shadow);--sh-s:var(--small-shadow)}
+@media(prefers-color-scheme:dark){:root{--page:#111113;--surface:#2a2a2e;--soft:#2a2a2e;--ink:#f5f5f7;--muted:#a1a1a6;--border:rgba(255,255,255,.11);--glass:rgba(28,28,31,.74);--shadow:0 24px 60px -28px rgba(0,0,0,.58);--small-shadow:0 8px 24px -14px rgba(0,0,0,.48);--accent:#a8bfe2}}
+*{box-sizing:border-box}html{background:var(--page);scroll-behavior:smooth}body{position:relative;isolation:isolate;background:var(--page);color:var(--ink);font:500 15px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.01em;padding:clamp(18px,4vh,52px) 18px 116px;gap:24px;transition:background-color .3s,color .3s;user-select:text;-webkit-user-select:text}
+body:before{content:"";position:fixed;z-index:-1;pointer-events:none;width:78vw;height:78vw;max-width:1050px;max-height:1050px;left:50%;top:42%;transform:translate(-50%,-50%);filter:blur(90px) saturate(1.6);opacity:.38;background:radial-gradient(ellipse at 30% 35%,#b9d6ff 0,transparent 48%),radial-gradient(ellipse at 72% 62%,#e4d4ff 0,transparent 48%);animation:ambient-drift 24s ease-in-out infinite alternate}
+@media(prefers-color-scheme:dark){body:before{opacity:.22}}
+@keyframes ambient-drift{from{transform:translate(-53%,-48%) scale(.96)}to{transform:translate(-47%,-52%) scale(1.06)}}
+main{width:min(900px,100%);background:var(--glass);backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);border:1px solid var(--border);border-radius:40px;box-shadow:var(--shadow);padding:clamp(22px,4vw,36px);animation:page-enter .8s var(--ease) both}
+@keyframes page-enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+h1,h2,header b{font-family:Inter,-apple-system,sans-serif;letter-spacing:-.045em;color:var(--ink)}h1{font-size:clamp(32px,6vw,46px);font-weight:750;line-height:1.04}h2{font-size:21px;font-weight:700;margin:30px 0 14px;gap:0}h2:before{display:none}
+.mode{margin-top:16px;background:var(--soft);border:1px solid var(--border);border-radius:18px;box-shadow:var(--small-shadow);padding:14px 17px;font-size:14px;color:var(--muted)}.mode.full{background:var(--surface)}
+.grid{gap:14px}.card{border:1px solid var(--border);border-radius:28px;box-shadow:var(--small-shadow);background:var(--surface);padding:19px;min-width:0;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.card small{display:block;color:var(--muted);font:500 11px/1.5 Inter,sans-serif;letter-spacing:.02em}.card b{display:block;color:var(--ink);font-size:22px;font-weight:700;letter-spacing:-.035em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.card p{font:400 12px/1.55 var(--mono);color:var(--muted);margin-top:7px;overflow-wrap:anywhere}.big{font:700 34px/1.2 var(--mono)!important;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.bar{height:9px;border:0;border-radius:99px;background:#e8e8ed;overflow:hidden;margin-top:12px}.bar i{background:#8e8e93;border-radius:99px;transition:width .6s var(--ease)}canvas{display:block;width:100%;height:90px;margin-top:12px;border:1px solid var(--border);border-radius:16px;background:var(--soft)}
+button{font:600 14px Inter,sans-serif;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:999px;box-shadow:var(--small-shadow);padding:11px 19px;cursor:pointer;transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s}button:hover{background:var(--ink);color:var(--page);transform:translateY(-4px);box-shadow:var(--shadow)}button:active{transform:scale(.95)}button:disabled{opacity:.48;cursor:wait;transform:none}button:focus-visible,a:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
+.rows{display:flex;flex-direction:column;gap:9px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--border);border-radius:16px;padding:12px 15px;box-shadow:none;background:var(--surface);overflow-wrap:anywhere;transition:transform .3s var(--ease),background .2s}.row:hover{transform:translateY(-2px);background:var(--soft)}.row b{font-weight:600}.row span{font:400 12px var(--mono);color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.hero{background:var(--soft);color:var(--ink);border:1px solid var(--border);border-radius:28px;box-shadow:var(--small-shadow);padding:22px;margin-top:18px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}.hero small{color:var(--muted)}.hero .score{font:700 52px/1 var(--mono);letter-spacing:-.06em;font-variant-numeric:tabular-nums}.hero ul{list-style:none;font-size:14px;flex:1;min-width:220px;color:var(--muted)}.hero li{position:relative;padding-left:17px}.hero li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border:0;border-radius:50%;background:#8e8e93}.hero li.ok:before{background:#636366}.note{color:var(--muted);font:400 12px/1.6 Inter,sans-serif;margin-top:14px}
+header{width:min(1040px,100%)}header a{color:var(--ink)}header svg{width:42px;height:42px}header b{font-size:30px;font-weight:800}header span{background:var(--soft);color:var(--muted);border:1px solid var(--border);font:700 10px var(--mono);letter-spacing:.08em;border-radius:99px;padding:5px 10px;transform:none}
+#home{width:min(1040px,100%);gap:54px}.stage{gap:22px}.stage h1{font-size:clamp(46px,8vw,86px);line-height:.98;font-weight:800}.stage h1 em{font-style:normal;font-size:.62em;white-space:nowrap;display:inline-block;background:var(--soft);color:var(--ink);border:1px solid var(--border);border-radius:20px;box-shadow:var(--small-shadow);padding:5px 15px;transform:rotate(-1deg);margin-top:10px}.stage p{font-size:17px;color:var(--muted);margin:22px 0;max-width:30em}.cta{display:inline-block;color:var(--page);text-decoration:none;font-weight:650;border:1px solid var(--ink);border-radius:999px;box-shadow:var(--small-shadow);padding:13px 23px;margin:0 10px 10px 0;background:var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s,color .25s}.cta.alt{background:var(--surface);color:var(--ink);border-color:var(--border)}.cta:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+#scene{border:0;background:transparent;filter:saturate(.45)}.feats{gap:16px}.feat{display:block;color:var(--ink);text-decoration:none;border:1px solid var(--border);border-radius:28px;box-shadow:var(--small-shadow);background:var(--glass);backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);padding:24px;transform-style:preserve-3d;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s;overflow:hidden}.feat:hover{box-shadow:var(--shadow)}.feat i{display:block;font-style:normal;font-size:38px;transform:translateZ(36px);width:max-content}.feat b{display:block;font-size:21px;letter-spacing:-.035em;margin:10px 0;transform:translateZ(24px)}.feat p{font-size:14px;color:var(--muted);transform:translateZ(12px)}.feat svg{display:block;width:54px;height:54px;fill:none;stroke:var(--muted);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.why{background:var(--soft);color:var(--ink);border:1px solid var(--border);border-radius:28px;padding:28px;box-shadow:var(--small-shadow)}.why h2{margin-top:0;color:var(--ink)}.why ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.why li{color:var(--muted);font-size:14px}.why li b{display:block;color:var(--ink);margin-bottom:3px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.reveal.in{opacity:1;transform:none}.feat.reveal.in{transform:perspective(900px);transition:opacity .8s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease)}
+nav{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;gap:4px;padding:7px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);border:1px solid var(--border);border-radius:999px;box-shadow:0 12px 36px -18px rgba(0,0,0,.3);max-width:calc(100vw - 20px)}nav a{position:relative;z-index:1;display:flex;align-items:center;gap:8px;height:46px;min-width:46px;justify-content:center;padding:0 14px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:600;transition:color .25s var(--ease),transform .25s var(--ease)}nav a:not(.on):hover,nav a:not(.on):focus-visible{transform:translateY(-4px);color:var(--ink)}nav a svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav a span{max-width:0;overflow:hidden;white-space:nowrap;margin-left:-8px;transition:max-width .35s var(--ease),margin .35s var(--ease)}nav a.on{color:#fff}nav a.on span{max-width:90px;margin-left:0}#pill{position:absolute;top:7px;height:46px;border-radius:999px;background:#1d1d1f;transition:left .7s var(--ease),width .7s var(--ease),background-color .3s;animation:slime-settle .7s var(--ease)}@media(prefers-color-scheme:dark){#pill{background:#f5f5f7}nav a.on{color:#1d1d1f}}@keyframes slime-settle{0%{transform:translateY(0) scaleY(1)}24%{transform:translateY(-12px) scaleY(.6)}58%{transform:translateY(0) scaleY(1.14)}78%{transform:translateY(0) scaleY(.9)}100%{transform:translateY(0) scaleY(1)}}
+@media(prefers-color-scheme:dark){.bar{background:#636366}.bar i{background:#c7c7cc}canvas{background:#2a2a2e}.feat svg{stroke:var(--muted)}#scene{filter:grayscale(.45) brightness(.85)} }
+@media(max-width:760px){.stage{grid-template-columns:1fr;text-align:center}.stage p{margin-inline:auto}#scene{height:360px;order:-1}}
+@media(max-width:430px){main{padding:18px;border-radius:28px}nav{bottom:12px}nav a{padding:0 10px}nav a.on span{max-width:70px;font-size:13px}.stage h1{font-size:clamp(42px,12vw,62px)}.why{padding:22px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}nav a,#pill,.feat{transition:none}}
+[hidden]{display:none!important}
+</style>
+
 </head>
 <body data-tab="home">
 <nav id="tabs"><b id="pill"></b><a href="#home" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="#specs" aria-label="Specs"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>Specs</span></a><a href="#live" aria-label="Live"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l3-8 6 16 3-8h4"/></svg><span>Live</span></a><a href="#net" aria-label="Internet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4-5"/><path d="M3 20h18"/></svg><span>Internet</span></a><a href="#lan" aria-label="Network"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="M11 8l-5 8M13 8l5 8"/></svg><span>Network</span></a></nav>
-<header><a href="#home" aria-label="Pulse home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="15" fill="#ff8fc7" stroke="#111" stroke-width="5"/><path d="M23 48V17h12a10.5 10.5 0 0 1 0 21H23" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>PULSE</b><span>PC</span></a></header>
+<header><a href="#home" aria-label="Pulse home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="15" fill="#ff8fc7" stroke="#111" stroke-width="5"/><path d="M23 48V17h12a10.5 10.5 0 0 1 0 21H23" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>PULSE</b><span>DEVICE</span></a></header>
 <div id="home">
   <div class="stage">
     <div>
       <h1>Know your<br>machine.<br><em>Meet Pulse.</em></h1>
-      <p>A small dashboard that shows what is inside your computer, what is eating its power, how fast your internet really is and who is connected to your network.</p>
-      <a class="cta" href="#specs">See my computer</a><a class="cta alt" href="#net">Test my internet</a>
+      <p>A device dashboard that shows what your device can share with the browser, what is using its resources, how fast your internet really is and what is connected to your network.</p>
+      <a class="cta" href="#specs">See my device</a><a class="cta alt" href="#net">Test my internet</a>
     </div>
     <canvas id="scene" role="img" aria-label="Rotating 3D processor with orbiting CPU, RAM, GPU and network"></canvas>
   </div>
@@ -109,17 +143,17 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
     <a class="feat reveal" href="#specs" style="--f:#ff6fae"><i><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 6v10M32 6v10M42 6v10M22 48v10M32 48v10M42 48v10M6 22h10M6 32h10M6 42h10M48 22h10M48 32h10M48 42h10"/><rect x="14" y="14" width="36" height="36" rx="7" fill="#fff"/><rect x="25" y="25" width="14" height="14" rx="3" fill="#111"/></svg></i><b>Specs</b><p>Processor, RAM, graphics card, motherboard and drives, with a health score.</p></a>
     <a class="feat reveal" href="#live" style="--f:#ffa9d0"><i><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="7" y="10" width="50" height="44" rx="8" fill="#fff"/><path d="M13 40h8l5-17 9 25 6-15 3 7h7"/></svg></i><b>Live analysis</b><p>Moving charts, and the apps that drink the most RAM.</p></a>
     <a class="feat reveal" href="#net" style="--f:#ffc2de"><i><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 46a25 25 0 0 1 50 0z" fill="#fff"/><path d="M32 46l13-17"/><circle cx="32" cy="46" r="5" fill="#111"/><path d="M13 55h38"/></svg></i><b>Internet speed</b><p>Download, upload, ping and your provider.</p></a>
-    <a class="feat reveal" href="#lan" style="--f:#ffdced"><i><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18L14 46M32 18l18 28M14 46h36"/><circle cx="32" cy="16" r="9" fill="#fff"/><circle cx="14" cy="47" r="9" fill="#fff"/><circle cx="50" cy="47" r="9" fill="#fff"/><circle cx="32" cy="16" r="2.5" fill="#111"/></svg></i><b>Network</b><p>The phones and computers connected to your Wi-Fi.</p></a>
+    <a class="feat reveal" href="#lan" style="--f:#ffdced"><i><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18L14 46M32 18l18 28M14 46h36"/><circle cx="32" cy="16" r="9" fill="#fff"/><circle cx="14" cy="47" r="9" fill="#fff"/><circle cx="50" cy="47" r="9" fill="#fff"/><circle cx="32" cy="16" r="2.5" fill="#111"/></svg></i><b>Network</b><p>The phones, tablets and computers connected to your Wi-Fi.</p></a>
   </div>
   <div class="why reveal">
     <h2>Why use it?</h2>
     <ul>
-      <li><b>Is my PC slow?</b>See if the RAM, processor or disk is the problem.</li>
-      <li><b>Before you buy parts</b>Know your RAM sticks, GPU and motherboard.</li>
+      <li><b>Is my device slow?</b>See whether memory, processing or storage may be the problem.</li>
+      <li><b>Know your hardware</b>See the hardware details your device and browser make available.</li>
       <li><b>Is my internet weak?</b>Measure it and compare with what you pay for.</li>
       <li><b>Strangers on Wi-Fi?</b>Spot devices you do not recognise.</li>
-      <li><b>Private</b>The agent runs on your own computer and uploads nothing about it.</li>
-      <li><b>Two modes</b>The website alone shows basic info. Run start.bat on Windows for everything.</li>
+      <li><b>Private</b>Device details stay on your device; this page does not upload them to a Pulse server.</li>
+      <li><b>Works across devices</b>Open the website on a computer, tablet or phone. Some deeper hardware details require a compatible local companion.</li>
     </ul>
   </div>
 </div>
@@ -129,7 +163,7 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 
   <section id="specs">
     <div class="hero" id="health" hidden><div><small>Health score</small><div class="score" id="score">–</div></div><ul id="tips"></ul></div>
-    <h2>Your computer</h2><div class="grid" id="cards"></div>
+    <h2>Your device</h2><div class="grid" id="cards"></div>
     <div id="extra"></div>
   </section>
 
@@ -152,7 +186,7 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 
   <section id="lan" hidden>
     <h2>Who is on your network</h2>
-    <p id="lanoff" class="mode">A web page is not allowed to see other devices. Start the agent with <b>start.bat</b>, then open <b>http://localhost:8765</b>.</p>
+    <div id="lanoff" class="mode"><b>Network scan availability</b><p style="margin-top:8px">A website opened in a normal browser cannot directly discover phones, computers or other devices on your Wi-Fi. This is a browser security restriction, not a Pulse setting.</p><p style="margin-top:8px"><b>On Windows:</b> if you have the Pulse local companion installed, run it on the computer connected to that Wi-Fi and keep it open while scanning. The companion is a separate app; it is not included in this website file.</p><p style="margin-top:8px"><b>On iPhone, iPad and Android:</b> use your Wi-Fi router's official app or administration page to view connected devices. Pulse does not currently include a mobile companion, so it cannot perform that scan directly from a phone.</p><p style="margin-top:8px">You can still use Pulse on any device for the browser-based system details and internet speed test that the browser supports.</p></div>
     <div id="lanon" hidden><button id="lbtn">Scan my network</button><p class="note" id="lmsg">Scan only networks you own. It lists connected devices, not what they are doing. A sleeping phone may not show up.</p><div class="rows" id="devs"></div></div>
   </section>
 </main>
@@ -265,7 +299,7 @@ async function api(path){const r=await fetch('/api/'+path,{headers:{'X-Pulse':'1
 function section(title,rows){if(!rows.length)return null;const d=el('div'),w=el('div','rows');w.append(...rows);d.append(el('h2','',title),w);return d}
 function showSpecs(s){
   const c=[];
-  c.push(card('System',s.os.name,['Version '+s.os.version+' · '+s.os.arch,'PC name: '+s.os.host,[s.os.maker,s.os.model].filter(Boolean).join(' ')]));
+  c.push(card('System',s.os.name,['Version '+s.os.version+' · '+s.os.arch,'Device name: '+s.os.host,[s.os.maker,s.os.model].filter(Boolean).join(' ')]));
   list(s.cpu).forEach(p=>c.push(card('Processor',p.name,[p.cores+' cores · '+p.threads+' threads','Max '+(p.mhz/1000).toFixed(2)+' GHz'])));
   const sticks=list(s.ram.sticks);
   c.push(card('Memory (RAM)',GB(s.ram.total),[sticks.length+' stick(s) installed']));
@@ -294,14 +328,14 @@ async function poll(specs){
     const l=await api('live'),up=l.uptime,ramp=l.ramUsed/l.ramTotal*100;
     gauge('cpu','Processor',l.cpu,'Up for '+Math.floor(up/86400)+'d '+Math.floor(up%86400/3600)+'h '+Math.floor(up%3600/60)+'m');
     gauge('ram','RAM',ramp,GB(l.ramUsed)+' used of '+GB(l.ramTotal)+' · '+GB(l.ramTotal-l.ramUsed)+' free');
-    const g=l.gpu||{};gauge('gpu','Graphics',g.load===null?NaN:g.load,[g.temp!=null?g.temp+' °C':'',g.memUsed!=null?'VRAM '+GB(g.memUsed):''].filter(Boolean).join(' · ')||(g.load===null?'Not reported by this PC':''));
+    const g=l.gpu||{};gauge('gpu','Graphics',g.load===null?NaN:g.load,[g.temp!=null?g.temp+' °C':'',g.memUsed!=null?'VRAM '+GB(g.memUsed):''].filter(Boolean).join(' · ')||(g.load===null?'Not reported by this device':''));
     gauge('disk','Disk activity',l.disk,'Time the drives are busy');
     gauge('netg','Network traffic',Math.min(100,(l.netDown+l.netUp)/12500000*100),'↓ '+rate(l.netDown)+'  ↑ '+rate(l.netUp)+' (scale: 100 Mbps)');
     const top=list(l.procs),max=top.length?top[0].mem:1;
     $('procs').replaceChildren(...top.map(p=>{const r=row(p.name+(p.count>1?' × '+p.count:''),GB(p.mem)),bar=el('div','bar'),i=el('i');bar.style.cssText='flex:1;margin:0';i.style.width=(p.mem/max*100)+'%';bar.append(i);r.insertBefore(bar,r.lastChild);return r}));
     health(specs,l);
-    $('mode').className='mode full';$('mode').textContent='Full mode: live data from the agent on this computer.';
-  }catch(e){$('mode').className='mode';$('mode').textContent='The agent stopped answering. Keep its window open (run start.bat again).'}
+    $('mode').className='mode full';$('mode').textContent='Full mode: live data from the companion on this device.';
+  }catch(e){$('mode').className='mode';$('mode').textContent='The local companion stopped responding. Restart it on this device and try again.'}
   setTimeout(()=>poll(specs),2000);
 }
 
@@ -354,7 +388,7 @@ $('lbtn').onclick=async()=>{
   try{const j=await api('scan'),d=list(j.devices);
     $('devs').replaceChildren(row(d.length+' device(s) found',j.wifi?'Wi-Fi: '+j.wifi:''),...d.map(x=>row(x.role||x.name||'Unknown device',[x.ip,x.mac,x.role&&x.name?x.name:''].filter(Boolean).join(' · '))));
     $('lmsg').textContent='Do not recognise a device? Change your Wi-Fi password in your router settings. Some phones use a random MAC address.'}
-  catch(e){$('lmsg').textContent='The scan failed. Make sure the agent window is still open.'}
+  catch(e){$('lmsg').textContent='The network scan could not run. Check that a compatible local companion is running on this device.'}
   b.disabled=false;b.textContent='Scan my network';
 };
 
@@ -365,7 +399,7 @@ $('lbtn').onclick=async()=>{
     $('mode').textContent='Reading your hardware…';
     const s=await api('specs');full=true;showSpecs(s);$('lanoff').hidden=true;$('lanon').hidden=false;$('procbox').hidden=false;$('gauges').replaceChildren();Object.keys(G).forEach(k=>delete G[k]);poll(s);
   }catch(e){
-    $('mode').textContent='Browser mode: only what a web page may see. For real RAM, GPU, temperatures, processes and network devices, run start.bat on Windows and use the page it opens.';
+    $('mode').textContent='Browser mode: showing the device details available to this browser. Deeper hardware and local-network scans need a compatible companion installed on this device.';
     browserInfo();browserLive();
   }
 })();
