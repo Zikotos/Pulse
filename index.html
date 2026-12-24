@@ -404,5 +404,12 @@ $('lbtn').onclick=async()=>{
   }
 })();
 </script>
+<style>
+*{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none}
+input,textarea,[contenteditable="true"]{-webkit-user-select:text!important;user-select:text!important}
+</style>
+<script>
+['copy','cut','selectstart','dragstart'].forEach(t=>document.addEventListener(t,e=>{const el=e.target.nodeType===1?e.target:e.target.parentElement;if(!el||!el.closest('input,textarea,[contenteditable="true"]'))e.preventDefault()},true));
+</script>
 </body>
 </html>
